@@ -1,10 +1,12 @@
 ## Snitik Swaroop
 
-Software Engineer at Holtec Asia. Working on RAG systems, agentic tooling, and ML pipeline infrastructure.
+Software Engineer at Holtec Asia and Founder of Sense+. Interested in machine learning, intelligent systems, and the intersection of data, algorithms, and software engineering.systems.
 
 [LinkedIn](https://www.linkedin.com/in/snitik7/) · [snitikswaroop@gmail.com](mailto:snitikswaroop@gmail.com)
 
 ---
+
+**[Replica](https://github.com/sniiitik/replica):** Reproduction of the MedMNIST v2 dermatological image classification benchmark using ResNet-18 and PyTorch. Achieved 74.28% test accuracy and 0.9175 AUC across three trials. Reduced calibration error by 46.95% through temperature scaling.
 
 **[DocMind](https://github.com/sniiitik/DocMind):** RAG document intelligence system. Evaluated three faithfulness-scoring methods (cosine similarity, RAGAS, LLM-as-judge) across 50 queries. Cosine correlated with RAGAS at r=0.222, exposing failure modes in citation interference and multi-hop retrieval.
 
