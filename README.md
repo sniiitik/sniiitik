@@ -1,10 +1,18 @@
 ## Snitik Swaroop
 
-Software Developer at Holtec International and Founder of Sense+. Interested in machine learning, intelligent systems, and the intersection of data, algorithms, and software engineering.systems.
+Software Developer at Holtec International and Founder of Sense+.
+
+My interests lie in machine learning, reliable intelligent systems, and software engineering, with a particular focus on model evaluation, uncertainty estimation, and real-world deployment.
 
 [Portfolio](https://sniiitik.github.io/snitikswaroop.com/) · [LinkedIn](https://www.linkedin.com/in/snitik7/) · [snitikswaroop@gmail.com](mailto:snitikswaroop@gmail.com)
 
 ---
+
+### Research & Publications
+- **Real-Time Sign Language Detection** - First-author paper, IEEE ACDSA 2024.
+- Research interests: applied machine learning, confidence calibration, selective prediction, and reliable AI systems.
+
+### Selected Projects
 
 **[Replica](https://github.com/sniiitik/replica):** Reproduction of the MedMNIST v2 dermatological image classification benchmark using ResNet-18 and PyTorch. Achieved 74.28% test accuracy and 0.9175 AUC across three trials. Reduced calibration error by 46.95% through temperature scaling.
 
@@ -16,7 +24,7 @@ Software Developer at Holtec International and Founder of Sense+. Interested in 
 
 ---
 
-### Stack
+### Technical Background
 
 **Languages:** Python, TypeScript/JavaScript, SQL, C++
 
