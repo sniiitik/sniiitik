@@ -2,7 +2,7 @@
 
 Software Developer at Holtec International and Founder of Sense+. Interested in machine learning, intelligent systems, and the intersection of data, algorithms, and software engineering.systems.
 
-[LinkedIn](https://www.linkedin.com/in/snitik7/) · [snitikswaroop@gmail.com](mailto:snitikswaroop@gmail.com)
+[Portfolio](https://sniiitik.github.io/snitikswaroop.com/) · [LinkedIn](https://www.linkedin.com/in/snitik7/) · [snitikswaroop@gmail.com](mailto:snitikswaroop@gmail.com)
 
 ---
 
